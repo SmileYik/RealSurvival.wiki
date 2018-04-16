@@ -41,5 +41,27 @@ As same as `Sleep`,`Energy` and `Hungery`,you can use this to make you full slee
     /rs item lore %Energy% %split% 100%
     /rs item lore %Hungery% %split% 20
   
+This is the command's format:
+    /rs item lore [label] %split% [a number]%
+    /rs item lore %Hungery% %split% [a number]
+    tip: [label] is `%Sleep%`,`%Energy%` or `%Thirst%`  
+  
 ## The label of `DrugEffect`, `MedicineDuration` and `Treatable`  
-You need eating medicines whan you get ill. So that you need some medicines
+You need taking medicines whan you get ill. So that you need some medicines. This is a way to DIY a medicine.
+Be sure your DIY item has two labels if you want to DIY a medicine. The first one is `MedicineDuration`, it means
+ that medicine duration. The second is `DrugEffect`, it means how many percents will be recoveried per second.  
+You can use these commands to create a simple medicine:  
+  
+    /rs item lore %DrugEffect% %split% 0.1%
+    /rs item lore %MedicineDuration% %split% 60  
+  
+The two commands can create a medicine what can recovery 0.1% per second and duration 60s.  
+  
+And now you have a simple medicine, on the basis we add another label --- `Treatable`. `Treatable` means only effect on the illness what you set. Let us use this command:  
+  
+    /rs item lore %Treatable% %split% cold;fever  
+  
+Then your medicine only effect on `cold` and `fever`.
+
+
+
