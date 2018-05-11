@@ -27,6 +27,7 @@
         #illness 代表是否清除玩家得病状态
         death:
           enable: true
+          sleep-during-the-day: true #是否可以在白天睡觉
           sleep: 20
           thirst: 20
           energy: 20
@@ -204,22 +205,22 @@
           - "LakeWater:10"
           - "Rainwater:10"
           - "SwampWater:10"
-          
+        
         effect:
-          food-effects:
-            foods:
+          food-effects:#原版食物的效果
+            foods: #将原版食物的名字放入这里
               - "RAW_CHICKEN"
-            effects:
-              RAW_CHICKEN:
-                sleep: 5%
-                thirst: 5%
-                energy: 10
-                temperature: 0
-                has-illness: true
-                illnesses:
+            effects: #这里为相对应食物的效果,格式为
+              RAW_CHICKEN: #foods中写入的食物名
+                sleep: 5% #睡眠度 可以为负数
+                thirst: 5% #饱和度 可以为负数
+                energy: 10 #能量 可以为负数
+                has-illness: true #吃下是否会生病
+                illnesses: #生病种类写这里面,格式为: "病名:几率"
                   - "Cold:10%"
                   - "Fever:10%"
-          mob-effects:
+          mob-effects: #怪物对玩家造成实际伤害时候传染的病种及传染几率,添加格式如下
+          #  - 怪物名:病名,几率%;病名2,几率2%;...;病名n,几率n%
             - ZOMBIE:Cold,10%;Ill,20%;Slight,5%
             - WITHER_SKELETON:Cold,20%
             - CREEPER:Cold,10%
@@ -231,7 +232,9 @@
             - WITCH:Cold,10%
             - ZOMBIE_VILLAGER:Cold,20%
             - ENDERMAN:Cold,10%
-          illness-effects:
+          illness-effects: #病种,可以自定义,直接在下面添加即可,添加格式
+          # - 病名(即该病的名字):效果1,持续时间1,强度1;效果2,持续时间2,强度2;...;效果n,持续时间n,强度n
+          #需要注意的是,持续时间是以游戏刻,1秒钟=20刻 
             - ThirstMin:WEAKNESS,130,3;WITHER,30,3
             - ThirstMax:SATURATION,130,1
             - EnergyMin:SLOW,130,1;WEAKNESS,130,3
