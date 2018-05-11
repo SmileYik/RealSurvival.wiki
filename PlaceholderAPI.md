@@ -1,0 +1,8 @@
+  - %rs_illness%     身体状况  | body information
+  - %rs_recovery%   病情治愈进度| illness recovery
+  - %rs_md%         药物持续时间|Medicine Duration 
+  - %rs_sleep% 睡眠度|sleep
+  - %rs_thirst% 滋润度|thirst
+  - %rs_temperature% 体温|temperature
+  - %rs_energy% 体力|energy
+  - %rs_weight% 负重|weigh
