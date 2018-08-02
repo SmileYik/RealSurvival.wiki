@@ -14,7 +14,7 @@ MCBBS发布帖: http://www.mcbbs.net/thread-691965-1-1.html
 * English  
 [DIY ITEM](https://github.com/SchoolUniform/RealSurvival/wiki/DIY-Item)  
 [PlaceholderAPI](https://github.com/SchoolUniform/RealSurvival/wiki/PlaceholderAPI)  
-[Config.yml](https://github.com/SchoolUniform/RealSurvival/wiki/Config.yml)  
+[Config.yml (updated at 2/8/2018 22:28)](https://github.com/SchoolUniform/RealSurvival/wiki/Config_en.yml)  
   
 * Chinese  
 [自定义物品](https://github.com/SchoolUniform/RealSurvival/wiki/DIY-Item_Chinese)  
