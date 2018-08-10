@@ -178,8 +178,7 @@
           left-block: BOOKSHELF
           right-block: WORKBENCH
           up-block: WORKBENCH
-    
-    
+
     strainer:
       - "Seawater:10"
       - "HotLakeWater:10"
@@ -206,6 +205,9 @@
               - "Cold:10%"
               - "Fever:10%"
       mob-effects:
+      #format:
+      #  - [Mob Name]:{[Illness Name],[A Percentage]};{[Illness Name],[A Percentage]};...;{[Illness Name],[A Percentage]}
+      #like '  - ZOMBIE:Cold,10%;Ill,20%;Slight,5%'
         - ZOMBIE:Cold,10%;Ill,20%;Slight,5%
         - WITHER_SKELETON:Cold,20%
         - CREEPER:Cold,10%
