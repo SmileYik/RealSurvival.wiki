@@ -75,11 +75,14 @@
           #骨折
             enable: true
             slight:
+            #得到的病名，需要在下面注册该病名
+              name: Slight
             #轻微骨折,默认是在高3格的地方摔下来有20%的几率轻微骨折
               high: 3
               chance: 20
              #重度骨折,类似轻微骨折
             severe:
+              name: Severe
               high: 6
               chance: 80
               #当收到伤害超过设定的伤害时,有相应几率骨折
@@ -88,9 +91,6 @@
             severe-chance: 30
           illness:
             enable: true
-            default-illness: 
-              - cold
-              - fever
           weight:
             enable: true
             max: 100
@@ -145,6 +145,7 @@
             - "MedicineDuration:Medicine Duration"
             - "Hungr:Hungry"
             - "Strainer:Strainer"
+            - "Effect:Effect"
               
         workbenchs:
         #工作台摆放形状
