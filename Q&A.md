@@ -14,4 +14,10 @@
 A：请注意使用java8或以上版本，如果有用过较为古老的插件版本，请尝试删除古老版本的配置文件。  
 若这些都达到了，请将服务器启动时的log提交给我。  
   
-#### Q：
+#### Q： 为什么我没有得病,但是一直都有Debuff呢?
+A: 在默认的config.yml中的"illness-effects"下面有几个默认的病种,这些病种名字分别为: "ThirstMin","ThirstMax","EnergyMin","SleepMin","SleepMax","Weight","Fever","Cold","Slight","Severe".  
+其中 "Slight"与"Severe"分别表示骨折时默认的骨折病名, 除掉这2个表示骨折的病种以外,其余病种效果作用于玩家时,玩家并不会显示出生病状态,这些病种的效果作用于玩家身上取决于RealSurvival中属性值的变化,例如睡眠,口渴度,温度等.  
+"ThirstMin" 表示当口渴度低下的时候给予的buff效果 与此相反 "ThirstMax" 表示口渴度饱和状态下给予的buff效果.  
+"EnergyMin","SleepMin","SleepMax" 分别表示 体力低下时给予的效果,睡眠低下给予的效果,睡眠饱和给予的效果.  
+当玩家负重超过上限时会加上"Weight"的效果,当玩家的体感温度低于正常温度范围则会赋予"Cold"效果,反之玩家体感温度高于正常温度范围则会赋予"Fever"效果. 你的正常(未生病)状态下Debuff来自于以上原因. 温度一直都是被忽略的一个buff来源.  
+解决方法如下: [记住要认真修改啊.](https://github.com/SchoolUniform/RealSurvival/wiki/Config.yml)
