@@ -20,4 +20,7 @@ A: 在默认的config.yml中的"illness-effects"下面有几个默认的病种,�
 "ThirstMin" 表示当口渴度低下的时候给予的buff效果 与此相反 "ThirstMax" 表示口渴度饱和状态下给予的buff效果.  
 "EnergyMin","SleepMin","SleepMax" 分别表示 体力低下时给予的效果,睡眠低下给予的效果,睡眠饱和给予的效果.  
 当玩家负重超过上限时会加上"Weight"的效果,当玩家的体感温度低于正常温度范围则会赋予"Cold"效果,反之玩家体感温度高于正常温度范围则会赋予"Fever"效果. 你的正常(未生病)状态下Debuff来自于以上原因. 温度一直都是被忽略的一个buff来源.  
-解决方法如下: [记住要认真修改啊.](https://github.com/SchoolUniform/RealSurvival/wiki/Config.yml)
+解决方法如下: [记住要认真修改啊.](https://github.com/SchoolUniform/RealSurvival/wiki/Config.yml)  
+  
+#### Q: 为什么没有中文
+A: 将插件的config.yml文件内的 `language: en` 改为 `language: zh` 后重载插件/服务器.
