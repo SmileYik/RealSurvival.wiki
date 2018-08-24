@@ -105,6 +105,7 @@ The format is:
   
 ### The label of `Temperature`
 **This will only work for clothes.**  
+**If other item has this label, the item will work for workbench which type is FURNACE, you should hold the item and right-click workbench, the workbench's temperature will rise**  
 The format is:   
   
     /rs item lore %temperature% %split% [a number]%  
@@ -113,4 +114,11 @@ If you send this command:
   
     /rs item lore %temperature% %split% 120%  
   
-Your somatosensory temperature will be 120% of the normal somatosensory temperature.
+Your somatosensory temperature will be 120% of the normal somatosensory temperature.  
+  
+### `EffectName`  
+Format:  
+  
+    /rs item lore %effectname% %split% [Illness's name]  
+  
+It will let you get Illness's effect, but not let you sick.
