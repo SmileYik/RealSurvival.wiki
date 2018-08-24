@@ -101,12 +101,31 @@ tip: [label] 是 `%sleep%`,`%energy%` 或者 `%thirst%`
   
 ### The label of `Temperature`
 **这类标签只作用于副手栏与装备栏.**  
+**当这类标签作用于普通物品时, 会使物品拥有给FURNACE类型工作台增加温度的效果, 具体用法为手上拿着具有此标签的普通物品右击FURNACE类型工作台的主方块**  
 格式为:   
   
     /rs item lore %temperature% %split% [a number]%  
+  
+或者是如下:  
+  
+    /rs item lore %temperature% %split% [数字1]% -- [数字2]%  
+    这个指令主要是给衣服之类用的, 数字1一般小于数字2, 在更新玩家温度的时候,插件会根据玩家最适温度范围和温度加成范围计算出最适温度  
   
 如果你用如下的指令:  
   
     /rs item lore %temperature% %split% 120%  
   
-然后将这个物品装备到装备栏,你的体感温度将会增加
+然后将这个物品装备到装备栏,你的体感温度将会增加  
+  
+### "EffectName"  
+  
+格式为:  
+  
+    /rs item lore %effectname% %split% [illness's name]  
+  
+主要用途为使用改物品时获得病种的效果而不得病.  
+举个例子:  
+  
+    /rs item lore %effectname% %split% SleepMin  
+  
+用完这句话后,你手中的物品被使用时,使用者会获得"SleepMin"这个病种的效果而不会得病
