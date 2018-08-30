@@ -23,4 +23,21 @@ A: 在默认的config.yml中的"illness-effects"下面有几个默认的病种,�
 解决方法如下: [记住要认真修改啊.](https://github.com/SchoolUniform/RealSurvival/wiki/Config.yml)  
   
 #### Q: 为什么没有中文
-A: 将插件的config.yml文件内的 `language: en` 改为 `language: zh` 后重载插件/服务器.
+A: 1. 将插件的config.yml文件内的 `language: en` 改为 `language: zh`  
+2. 删除items/water.yml  
+3. 文件重载插件/服务器.  
+  
+#### Q: 为什么一开始温度上不去?  
+A:   
+方法一:  
+1. 打开RandomDay.yml文件  
+2. 打开关于生物群系的wiki  
+3. 对照wiki配置生物群系的基础温度  
+4. 配置每一天的基础温度
+5. 重载插件/重启服务器  
+  
+方法二:  
+1. 利用[temperature标签](https://github.com/SchoolUniform/RealSurvival/wiki/DIY-Item_Chinese#the-label-of-temperature)设计几件衣服
+2. 给玩家穿.  
+  
+推荐两种方法都做,因为我没有配置生物群系温度.  
