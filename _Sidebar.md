@@ -2,6 +2,7 @@
 [DIY ITEM](https://github.com/SchoolUniform/RealSurvival/wiki/DIY-Item)  
 [PlaceholderAPI](https://github.com/SchoolUniform/RealSurvival/wiki/PlaceholderAPI)  
 [Config.yml](https://github.com/SchoolUniform/RealSurvival/wiki/Config_en.yml)  
+[RandomDay.yml](https://github.com/SchoolUniform/RealSurvival/wiki/randomday)  
   
 * Chinese  
 [自定义物品](https://github.com/SchoolUniform/RealSurvival/wiki/DIY-Item_Chinese)  
