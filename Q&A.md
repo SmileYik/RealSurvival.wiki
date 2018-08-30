@@ -1,3 +1,6 @@
+  
+**有问题, 你提出来, 我有时间有心情的话, 会写这里的. 脑残问题除外**  
+
 # 在开始前要做的事情  
 你可能需要了解下《提問的智慧》：[原文](http://www.catb.org/~esr/faqs/smart-questions.html) | [译文](https://github.com/ryanhanwu/How-To-Ask-Questions-The-Smart-Way/blob/master/README-zh_CN.md)  
 你可能还需要了解下服务器中文件夹的含义，如下所示：  
@@ -9,7 +12,7 @@
         |RealSurvival <- （存放RealSurvival的配置文件的文件夹）
         |RealSurvival.jar <- （RealSurvival插件本体）
   
-
+## 下面是不愉快的回答时间  
 #### Q: 为什么我将插件放入plugins文件夹没效果呢？  
 A：请注意使用java8或以上版本，如果有用过较为古老的插件版本，请尝试删除古老版本的配置文件。  
 若这些都达到了，请将服务器启动时的log提交给我。  
@@ -41,3 +44,6 @@ A:
 2. 给玩家穿.  
   
 推荐两种方法都做,因为我没有配置生物群系温度.  
+  
+#### Q: 为什么1.13版本不能白天睡觉?  
+A: 这个是真的抱歉... 先停止使用白天睡觉吧.  
