@@ -11,3 +11,4 @@
 [Effect格式](https://github.com/SchoolUniform/RealSurvival/wiki/Effect-Chinese)  
 [查看配方的方法](https://github.com/SchoolUniform/RealSurvival/wiki/View-Recipe)  
 [RandomDay.yml](https://github.com/SchoolUniform/RealSurvival/wiki/randomday_Chinese)  
+[Q&A](https://github.com/SchoolUniform/RealSurvival/wiki/Q&A)
